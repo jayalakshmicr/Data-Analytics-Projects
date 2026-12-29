@@ -36,7 +36,7 @@ Employee Attrition & Performance Dashboard Using Power BI .
 [View Project](https://github.com/jayalakshmicr/Financial-Fraud-Analysis-Tableau)
 
 ### 4. Supply Chain Management - SQL
-[View Project]()
+[View Project](https://github.com/jayalakshmicr/supply-chain-analysis)
 
 ## 🎯 Career Goal
 
