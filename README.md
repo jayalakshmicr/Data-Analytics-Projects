@@ -32,7 +32,11 @@ Employee Attrition & Performance Dashboard Using Power BI .
 ### 2.Telecom Customer Churn Analysis -Excel
 [view project]
 (https://github.com/jayalakshmirnair854-bit/Telecom-Customer-Churn-Excel)
+### 3. Financial Fraud Analysis - Tableau
+[View Project]()
 
+### 4. Supply Chain Management - SQL
+[View Project]()
 
 ## 🎯 Career Goal
 
