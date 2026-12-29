@@ -13,9 +13,6 @@ I am passionate about Data Analytics and enjoy working with data to discover mea
 - Tableau
 - SQL
 - Python
-## 📚 Currently Learning
-
-- Machine Learning
 
 ## 📊 Projects
 
@@ -35,6 +32,7 @@ Employee Attrition & Performance Dashboard Using Power BI .
 ### 2.Telecom Customer Churn Analysis -Excel
 [view project]
 (https://github.com/jayalakshmirnair854-bit/Telecom-Customer-Churn-Excel)
+
 
 ## 🎯 Career Goal
 
